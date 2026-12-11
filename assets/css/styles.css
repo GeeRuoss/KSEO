@@ -2,7 +2,13 @@
 @font-face{font-family:Clash;src:url('../fonts/ClashDisplay-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:Clash;src:url('../fonts/ClashDisplay-Semibold.woff2') format('woff2');font-weight:600;font-display:swap}
 @font-face{font-family:Clash;src:url('../fonts/ClashDisplay-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
-:root{--paper:#f2f1e9;--white:#fff;--ink:#252820;--muted:#565b50;--lime:#d9ee72;--line:#c8cbbd;--max-width:1600px;--gutter:clamp(22px,4.2vw,80px);--radius:18px;--header:110px;--body:Arial,Helvetica,sans-serif;--display:Clash,Arial,sans-serif}
+@font-face {
+  font-family: "Helvetica Neue LT Std 53 Extended";
+  src: local("HelveticaNeueLTStd-Ex"), local("Helvetica Neue LT Std 53 Extended");
+  font-style: normal;
+  font-weight: 400;
+}
+:root{--paper:#f2f1e9;--white:#fff;--ink:#252820;--muted:#565b50;--lime:#d9ee72;--line:#c8cbbd;--max-width:1600px;--gutter:clamp(22px,4.2vw,80px);--radius:18px;--header:110px;--body:"Helvetica Neue LT Std 53 Extended","Helvetica Neue",Arial,sans-serif;--display:Clash,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 24px)}
 body{background:var(--paper);color:var(--ink);font:400 1.125rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
