@@ -1,7 +1,7 @@
-# KSEO | Travaux spéciaux
+# KSÉO | Travaux acrobatiques
 
-Aperçu du site : https://geeruoss.github.io/KSEO/
+Site : https://kseo.ch/
 
-Travaux sur corde et accès difficiles en Valais. Les coordonnées de contact seront ajoutées ultérieurement.
+Olivier Genet, guide de montagne. Travaux acrobatiques en Valais dans les falaises, sur les bâtiments et sur les chantiers difficiles d’accès.
 
-Photographies d’illustration : Juup Schram et Elliott Ledain, Unsplash. Sources et crédits complets sur la page Conditions du site.
+Photographies d’illustration : Juup Schram et Elliott Ledain, Unsplash. Sources et crédits sur la page Conditions du site.

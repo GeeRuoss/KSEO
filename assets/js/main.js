@@ -38,7 +38,7 @@
     const name = String(data.get('name') || '').trim();
     const place = String(data.get('place') || '').trim();
     const need = String(data.get('need') || '').trim();
-    return `Bonjour Olivier,${name ? ` je m’appelle ${name} et` : ''} je souhaite discuter d’un chantier avec KSEO.${place ? `\n\nLieu : ${place}` : ''}${need ? `\n\nMon besoin : ${need}` : ''}\n\nPouvons-nous en discuter ?`;
+    return `Bonjour Olivier,${name ? ` je m’appelle ${name} et` : ''} je souhaite discuter d’un chantier avec KSÉO.${place ? `\n\nLieu : ${place}` : ''}${need ? `\n\nMon besoin : ${need}` : ''}\n\nPouvons-nous en discuter ?`;
   }
   function update() { preview.textContent = message(); status.textContent = ''; }
   form.addEventListener('input', update); update();
